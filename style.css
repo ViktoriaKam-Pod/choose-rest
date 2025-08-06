@@ -1,0 +1,40 @@
+body {
+  background: rgb(210, 210, 235);
+}
+#animate {
+  animation: beat 2s linear infinite;
+  position: fixed;
+  top: 15px;
+  margin: 20px;
+}
+@keyframes beat {
+  0% {font-size: 25px; opacity: 1;}
+  50% {font-size: 25px; opacity: 1; color: red;}
+  100% {font-size: 27px; opacity: 1; color: red;}
+  
+}
+.header, #image-container, #content, #btn{
+display: flex;
+justify-content: center;
+}
+#one, #two {
+  padding: 10px 20px;
+  background-color: grey;
+  font-size: 20px;
+  border: 4px ridge #dfded6;
+}
+#one:hover, #two:hover {
+  color: aqua;
+}
+#myImage {
+  border: 1rem ridge #dfded6;
+  width: 400px;
+}
+#oneImage{
+  width: 270px;
+  height: 390px;
+}
+li {
+  font-size: 17px;
+  margin-top: 15px;
+}
